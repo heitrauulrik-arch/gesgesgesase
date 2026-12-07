@@ -1,0 +1,17 @@
+{
+  "key.obsidianclient.open": "Obsidian Client öffnen",
+  "key.obsidianclient.inspector": "Activity Inspector umschalten",
+  "key.obsidianclient.esp": "ESP umschalten",
+  "key.obsidianclient.chunkfinder": "Chunk Finder umschalten",
+  "key.obsidianclient.freecam": "Freecam umschalten",
+  "key.obsidianclient.blockesp": "Block ESP umschalten",
+  "key.obsidianclient.nametags": "Nametags umschalten",
+  "key.obsidianclient.autortp": "autortp: Hugo an/aus (Alarm beenden)",
+  "key.obsidianclient.hud": "HUD umschalten",
+  "key.obsidianclient.freunde": "Freunde umschalten",
+  "key.obsidianclient.trails": "Trails umschalten",
+  "key.obsidianclient.jumpcircles": "Jump Circles umschalten",
+  "key.obsidianclient.trajectories": "Trajectories umschalten",
+  "key.obsidianclient.gamma": "Gamma umschalten",
+  "key.obsidianclient.weather": "Weather umschalten"
+}
